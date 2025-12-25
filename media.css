@@ -6,7 +6,7 @@
         width: 100px;
     }
     .hero_section{
-    background: linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)),url(../pics/banner.jpeg);
+    background: linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)),url(pics/banner.jpeg);
      background-size: cover;
     }
     .main_child{
@@ -101,6 +101,7 @@
         padding: 17px 99px;
     }
     .for_input > div > a{
+        padding: 8px 50px ;
         font-size: 100%;
     }
     .second_section{
@@ -144,15 +145,26 @@
     }
     .four_child_1{
         align-items: start;
-        background-color: aquamarine;
+        /* background-color: aquamarine; */
+    }
+    .four_child_1 > .p  {
+        width: 100%;
+        /* background-color: aquamarine; */
+        text-align: center;
+    }
+    .email_2{
+        width: 100%;
+        justify-content: center;
+        /* background-color: aquamarine; */
     }
     .email_2 > input{
-        padding: 10px 100px;
+        padding: 20px 100px;
     }
     .email_2 {
-        height: 5vh;
+        /* height: 5vh; */
     }
     .email_2 > a{
+        padding: 20px 50px;
         font-size: 100%;
     }
 }
