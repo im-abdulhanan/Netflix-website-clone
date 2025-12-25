@@ -1,0 +1,158 @@
+@media screen and (max-width:599px) {
+    .nav_child{
+        gap: 30%;
+    }
+    .netflix_name{
+        width: 100px;
+    }
+    .hero_section{
+    background: linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)),url(../pics/banner.jpeg);
+     background-size: cover;
+    }
+    .main_child{
+    display: flex;
+    justify-content: top;
+    }
+    .inside_main_child{
+        width: 100%;
+        justify-content: start;
+        gap: 30px;
+        /* justify-content: start; */
+        
+    } 
+    .inside_main_child > h1{
+        width: 100%;
+        font-size: 30px;
+    }
+    input{
+        padding: 12px 50px;
+    }
+    .for_input {
+        /* display: block; */
+        gap: 20px;
+        flex-direction: column;
+    }
+    .for_input > div{
+        width: 50%;
+        padding: 15px ;
+    }
+    .for_input > div > a {
+        font-size: 120%;
+        font-weight: 500;
+    }
+
+    /* Second Section */
+    .second_section{
+        /* border: 1px solid white; */
+        height: 200vh;
+        align-items: start;
+        padding: 20px 0px ;
+    }
+    .second_child{
+        justify-content: start;
+        height: 195vh;
+        gap: 30px;
+    }
+    .descerption{
+        grid-template-columns: 1fr;
+        grid-template-rows: repeat(4,40%);
+        height: 80vh;
+        gap: 20px;
+    }
+
+    /* Four Section */
+    .four_child_1{
+        align-items: start;
+    }
+    .four_child_1 > .p > p {
+        text-align: center;
+    }
+
+    .email_2{
+        width: 100%;
+        flex-direction: column;
+        /* background-color: aquamarine; */
+        align-items: center;
+        gap: 10px;
+    }
+    .email_2 > input{
+        padding: 12px 80px;
+    }
+    .email_2 > a{
+        font-size: 100%;
+
+    }
+    .help_us{
+        height: 80vh;
+        padding-top: 20px;
+        grid-template-columns: repeat(2,40%);
+        gap: 20px;
+        align-items: start;
+    }
+    /* .help_1 > ul > li > a{
+        font-size: 10px;
+    } */
+
+
+}
+
+@media screen and (min-width:600px) and (max-width:899px) {
+    input{
+        padding: 17px 99px;
+    }
+    .for_input > div > a{
+        font-size: 100%;
+    }
+    .second_section{
+        height: 160vh;
+        align-items: start;
+        padding: 50px 0px;
+    }
+    .second_child{
+        height: 150vh;
+        /* justify-content: ; */
+        gap: 20px;
+    }
+    .inside_main_child{
+        width: 77%;
+        justify-content: start;
+        gap: 50px;
+    }
+    .for_input > div{
+        width: 50%;
+    }
+    .pic_scroll{
+        height: 50vh;
+    }
+    .descerption{
+        grid-template-columns:repeat(2,50%);
+        gap: 20px;
+        align-content: start;
+        padding: 30px 30px;
+        height: 100vh;
+        align-items:center;
+        justify-content: center;
+        /* flex-direction: column; */
+
+         /* grid-template-rows: repeat(2,40%); */
+    } 
+    .descerption > div{
+       height: 35vh;
+    } 
+    .icon_1{
+        width: 50px;
+    }
+    .four_child_1{
+        align-items: start;
+        background-color: aquamarine;
+    }
+    .email_2 > input{
+        padding: 10px 100px;
+    }
+    .email_2 {
+        height: 5vh;
+    }
+    .email_2 > a{
+        font-size: 100%;
+    }
+}
